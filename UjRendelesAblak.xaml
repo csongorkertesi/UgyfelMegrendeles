@@ -1,0 +1,21 @@
+﻿<Window x:Class="UgyfelMegrendeles.UjRendelesAblak"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:UgyfelMegrendeles"
+        mc:Ignorable="d"
+        Title="UjRendelesAblak" Height="282" Width="245">
+    <Grid>
+		<Label Content="Ügyfél" HorizontalAlignment="Left" Margin="20,20,0,0" VerticalAlignment="Top"/>
+		<ComboBox HorizontalAlignment="Left" Margin="100,20,0,0" VerticalAlignment="Top" Width="120" Height="24" x:Name="inputUgyfel" />
+		<Label Content="Termék" HorizontalAlignment="Left" Margin="20,50,0,0"></Label>
+		<TextBox HorizontalAlignment="Left" VerticalAlignment="Top" Margin="100,50,0,0" Width="120" Height="24" x:Name="inputTermek"></TextBox>
+		<Label Content="Mennyiség" HorizontalAlignment="Left" Margin="20,80,0,0"></Label>
+		<TextBox HorizontalAlignment="Left" VerticalAlignment="Top" Margin="100,80,0,0" Width="120" Height="24" x:Name="inputMennyiseg"></TextBox>
+		<Label Content="Dátum" HorizontalAlignment="Left" Margin="20,110,0,0"></Label>
+		<DatePicker HorizontalAlignment="Left" VerticalAlignment="Top" Margin="100,110,0,0" Width="120" Height="24" x:Name="inputDatum"></DatePicker>
+		<CheckBox Content="Ki van szállítva" Margin="25,140,0,0" x:Name="inputDelivered"></CheckBox>
+		<Button Height="24" Margin="10,0,10,10" VerticalAlignment="Bottom" Click="Button_Click">Hozzáadás</Button>
+	</Grid>
+</Window>
